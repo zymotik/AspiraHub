@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke Norman | Building people and organisations that last</title>
+<meta name="description" content="Luke Norman, Global Training & Organisational Development Consultant with 20+ years' experience across Europe, Africa, the Middle East and Asia. Available in the UK and worldwide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--forest:#1f3d2b;--moss:#3f6b47;--sage:#dfe8d8;--sand:#f4efe4;--clay:#b8643b;--gold:#d9a441;--ink:#1d261f;--muted:#5a665c}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Source Sans 3",system-ui,sans-serif;color:var(--ink);background:var(--sand);line-height:1.65;font-size:17px}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{font-family:Lora,Georgia,serif;font-weight:600;letter-spacing:-.01em}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+  .topbar{background:var(--forest);color:#cfe0c8;font-size:.88rem;text-align:center;padding:8px}
+  .topbar b{color:var(--gold)}
+  header{background:#fff;border-bottom:4px solid var(--gold)}
+  .nav{display:flex;justify-content:space-between;align-items:center;height:78px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .seal{width:44px;height:44px;border-radius:50%;border:2px solid var(--forest);display:grid;place-items:center;font-family:Lora,serif;font-weight:600;color:var(--forest)}
+  .brand div strong{display:block;font-family:Lora,serif;font-size:1.15rem;color:var(--forest)}
+  .brand div small{color:var(--muted);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase}
+  .nav nav{display:flex;gap:26px;font-weight:600;color:var(--forest)}
+  .nav nav a:hover{color:var(--clay)}
+  .btn{display:inline-block;padding:14px 26px;border-radius:6px;font-weight:700;transition:.2s}
+  .btn-clay{background:var(--clay);color:#fff}
+  .btn-clay:hover{background:#9c5230}
+  .btn-line{border:2px solid #fff;color:#fff}
+  .btn-line:hover{background:#fff;color:var(--forest)}
+  .hero{position:relative;color:#fff;background:linear-gradient(100deg,rgba(23,48,33,.96) 0%,rgba(31,61,43,.85) 50%,rgba(63,107,71,.5) 100%),radial-gradient(circle at 80% 30%,#7aa36b 0,#3f6b47 40%,#1f3d2b 80%);overflow:hidden}
+  .hero svg.globe{position:absolute;right:-60px;top:50%;transform:translateY(-50%);width:620px;opacity:.28}
+  .hero .wrap{position:relative;padding:110px 24px 120px}
+  .hero .tag{display:inline-block;background:var(--gold);color:var(--forest);font-weight:700;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:4px;margin-bottom:22px}
+  .hero h1{font-size:clamp(2.4rem,5vw,4rem);line-height:1.1;max-width:720px;margin-bottom:22px}
+  .hero p{font-size:1.2rem;max-width:600px;color:#dbe7d5;margin-bottom:34px}
+  .hero .row{display:flex;gap:14px;flex-wrap:wrap}
+  .quick{background:#fff;margin-top:-50px;position:relative;border-radius:10px;box-shadow:0 20px 40px rgba(31,61,43,.15);display:grid;grid-template-columns:repeat(3,1fr)}
+  .quick a{padding:30px 28px;border-right:1px solid #eee;display:block;transition:.2s}
+  .quick a:last-child{border-right:none}
+  .quick a:hover{background:var(--sage)}
+  .quick h3{color:var(--forest);font-size:1.2rem;margin-bottom:6px}
+  .quick p{color:var(--muted);font-size:.95rem}
+  .quick span{color:var(--clay);font-weight:700;font-size:.9rem;display:inline-block;margin-top:10px}
+  section{padding:100px 0}
+  .kick{color:var(--clay);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.82rem;margin-bottom:10px}
+  h2{font-size:clamp(1.9rem,3.4vw,2.8rem);color:var(--forest);line-height:1.15;margin-bottom:18px}
+  .mission{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+  .mission p{color:#38443a;margin-bottom:16px;font-size:1.08rem}
+  blockquote{background:var(--forest);color:#e7efe2;border-radius:10px;padding:40px;font-family:Lora,serif;font-style:italic;font-size:1.4rem;line-height:1.45;position:relative}
+  blockquote::before{content:"“";position:absolute;top:-10px;left:24px;font-size:6rem;color:var(--gold);line-height:1}
+  blockquote cite{display:block;margin-top:18px;font-family:"Source Sans 3";font-style:normal;font-size:.95rem;color:var(--gold);font-weight:700}
+  .impact{background:var(--sage)}
+  .figs{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:44px}
+  .fig{background:#fff;border-radius:10px;padding:30px;border-top:5px solid var(--moss)}
+  .fig:nth-child(2){border-color:var(--clay)}.fig:nth-child(3){border-color:var(--gold)}.fig:nth-child(4){border-color:var(--forest)}
+  .fig strong{font-family:Lora,serif;font-size:2.6rem;color:var(--forest);display:block;line-height:1.1}
+  .fig span{color:var(--muted)}
+  .areas{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:44px}
+  .area{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 6px 18px rgba(31,61,43,.06)}
+  .area .top{height:120px;display:flex;align-items:flex-end;padding:18px 24px;color:#fff;font-family:Lora,serif;font-size:1.25rem;font-weight:600}
+  .area .body{padding:22px 24px 28px}
+  .area p{color:var(--muted)}
+  .g1{background:linear-gradient(135deg,#3f6b47,#1f3d2b)}.g2{background:linear-gradient(135deg,#b8643b,#7a3e22)}.g3{background:linear-gradient(135deg,#d9a441,#a8771f)}
+  .g4{background:linear-gradient(135deg,#5a7f8c,#2f4a55)}.g5{background:linear-gradient(135deg,#6f8b5b,#3d5530)}.g6{background:linear-gradient(135deg,#8c6a4f,#5a412d)}
+  .where{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:36px}
+  .where div{background:#fff;border-radius:8px;padding:20px;text-align:center;font-weight:700;color:var(--forest);border:1px solid #e3ddcf}
+  .where small{display:block;font-weight:400;color:var(--muted);font-size:.85rem}
+  .tl{margin-top:44px;display:grid;gap:0}
+  .tl-item{display:grid;grid-template-columns:140px 30px 1fr;gap:20px}
+  .tl-item .yr{text-align:right;font-family:Lora,serif;color:var(--clay);font-weight:600;padding-top:2px}
+  .tl-item .line{position:relative}
+  .tl-item .line::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;background:#cfd8c8;transform:translateX(-50%)}
+  .tl-item .line::after{content:"";position:absolute;left:50%;top:6px;width:16px;height:16px;border-radius:50%;background:var(--moss);border:3px solid var(--sand);transform:translateX(-50%)}
+  .tl-item .c{padding-bottom:36px}
+  .tl-item h3{color:var(--forest);font-size:1.2rem}
+  .tl-item .org{color:var(--moss);font-weight:700;font-size:.93rem}
+  .tl-item p{color:#424e44;margin-top:6px}
+  .skillwrap{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+  .sk{background:#fff;border-radius:10px;padding:26px}
+  .sk h3{color:var(--forest);font-size:1.1rem;margin-bottom:12px;padding-bottom:10px;border-bottom:2px solid var(--sage)}
+  .sk li{list-style:none;padding:5px 0;color:#38443a}
+  .sk li::before{content:"✓ ";color:var(--moss);font-weight:700}
+  .join{background:var(--forest);color:#fff;text-align:center}
+  .join h2{color:#fff}
+  .join p{color:#cfe0c8;max-width:600px;margin:0 auto 30px;font-size:1.12rem}
+  footer{background:#162c1f;color:#9fb59a;padding:28px 0;font-size:.9rem}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  @media(max-width:900px){
+    .nav nav{display:none}
+    .quick,.mission,.areas,.skillwrap{grid-template-columns:1fr}
+    .quick a{border-right:none;border-bottom:1px solid #eee}
+    .figs{grid-template-columns:1fr 1fr}
+    .where{grid-template-columns:1fr 1fr}
+    .tl-item{grid-template-columns:70px 24px 1fr;gap:12px}
+    .hero svg.globe{display:none}
+  }
+</style>
+</head>
+<body>
+<div class="topbar">Now accepting <b>UK</b> and international engagements for 2027</div>
+<header>
+  <div class="wrap nav">
+    <a href="#" class="brand"><span class="seal">LN</span><div><strong>Luke Norman</strong><small>Training &amp; Organisational Development</small></div></a>
+    <nav><a href="#mission">Approach</a><a href="#areas">Expertise</a><a href="#journey">Experience</a><a href="#contact">Contact</a></nav>
+    <a href="#contact" class="btn btn-clay">Get in touch</a>
+  </div>
+</header>
+
+<section class="hero" style="padding:0">
+  <svg class="globe" viewBox="0 0 200 200" fill="none" stroke="#fff" stroke-width=".8">
+    <circle cx="100" cy="100" r="90"/>
+    <ellipse cx="100" cy="100" rx="45" ry="90"/><ellipse cx="100" cy="100" rx="75" ry="90"/><line x1="100" y1="10" x2="100" y2="190"/>
+    <ellipse cx="100" cy="100" rx="90" ry="30"/><ellipse cx="100" cy="100" rx="90" ry="60"/><line x1="10" y1="100" x2="190" y2="100"/>
+  </svg>
+  <div class="wrap">
+    <span class="tag">Global · Grounded · People-first</span>
+    <h1>Building people and organisations that last.</h1>
+    <p>For more than 20 years I’ve worked alongside teams on four continents, designing training and operational standards that help people do their best work.</p>
+    <div class="row">
+      <a class="btn btn-clay" href="#contact">Discuss your project</a>
+      <a class="btn btn-line" href="#mission">Learn about my approach</a>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="quick">
+    <a href="#areas"><h3>For organisations</h3><p>Training strategy, SOPs and workflow reviews.</p><span>Explore expertise →</span></a>
+    <a href="#areas"><h3>For L&amp;D and HR teams</h3><p>Programme design, onboarding and train-the-trainer.</p><span>See services →</span></a>
+    <a href="#contact"><h3>For recruiters</h3><p>Open to senior L&amp;D and OD roles in the UK.</p><span>Get in touch →</span></a>
+  </div>
+</div>
+
+<section id="mission">
+  <div class="wrap mission">
+    <div>
+      <p class="kick">My approach</p>
+      <h2>Simple systems, built with the people who use them</h2>
+      <p>I am an international operations and talent development leader. My strength lies in bridging technical systems with practical, people-focused training so teams can do their best work.</p>
+      <p>I began in desktop publishing and production technology, then grew into global consulting, learning science and organisational effectiveness, spending over a decade on the ground across Europe, Africa, the Middle East and Asia.</p>
+      <p>Whether overhauling operational frameworks or guiding international teams through change, the goal is the same: make it simpler, and make it last.</p>
+    </div>
+    <blockquote>I focus on simplifying complexity and building systems that actually work for the people using them.<cite>Luke Norman</cite></blockquote>
+  </div>
+</section>
+
+<section class="impact">
+  <div class="wrap">
+    <p class="kick">Impact</p>
+    <h2>Work that reaches around the world</h2>
+    <div class="figs">
+      <div class="fig"><strong>1,500+</strong><span>personnel supported by training ecosystems</span></div>
+      <div class="fig"><strong>70</strong><span>countries in scope</span></div>
+      <div class="fig"><strong>1,000+</strong><span>languages, including sign language and braille</span></div>
+      <div class="fig"><strong>240</strong><span>countries and territories served by the network</span></div>
+    </div>
+    <div class="where">
+      <div>United Kingdom<small>Home &amp; on-site</small></div>
+      <div>Europe<small>Field experience</small></div>
+      <div>East Africa<small>Field experience</small></div>
+      <div>Middle East<small>Field experience</small></div>
+      <div>South &amp; East Asia<small>Field experience</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <p class="kick">Areas of expertise</p>
+    <h2>How I support your organisation</h2>
+    <div class="areas">
+      <div class="area"><div class="top g1">Learning strategy</div><div class="body"><p>Training architectures and adult learning frameworks across headquarters and international operations.</p></div></div>
+      <div class="area"><div class="top g2">Talent development</div><div class="body"><p>Localised onboarding and advanced training that lift skills and professional standards.</p></div></div>
+      <div class="area"><div class="top g3">Standards &amp; SOPs</div><div class="body"><p>Process auditing, SOP development and quality management for consistency at scale.</p></div></div>
+      <div class="area"><div class="top g4">Intercultural communication</div><div class="body"><p>Systems and best practice that bridge language barriers across global teams.</p></div></div>
+      <div class="area"><div class="top g5">Workflow optimisation</div><div class="body"><p>On-site assessment to find and resolve production and digital bottlenecks.</p></div></div>
+      <div class="area"><div class="top g6">Stakeholder alignment</div><div class="body"><p>A bridge between regional teams and leadership, building cohesion across territories.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="journey" style="padding-top:0">
+  <div class="wrap">
+    <p class="kick">Experience</p>
+    <h2>A career rooted in craft, grown into leadership</h2>
+    <div class="tl">
+      <div class="tl-item"><span class="yr">2020–now</span><span class="line"></span><div class="c"><h3>Global Training &amp; Organisational Development Manager</h3><span class="org">WTBS · Remote, Portugal</span><p>Strategic redesign of global training architectures and adult learning frameworks.</p></div></div>
+      <div class="tl-item"><span class="yr">2012–2020</span><span class="line"></span><div class="c"><h3>Global Operations &amp; Training Consultant</h3><span class="org">WTBS · London, hybrid</span><p>Workflow optimisation, talent development and cross-cultural communication across Europe, East Africa, the Middle East and South/East Asia.</p></div></div>
+      <div class="tl-item"><span class="yr">2007–2012</span><span class="line"></span><div class="c"><h3>Production Specialist &amp; Project Lead</h3><span class="org">IBSA · Greater London</span><p>End-to-end multilingual production and internal training for new markets.</p></div></div>
+      <div class="tl-item"><span class="yr">2003–2007</span><span class="line"></span><div class="c"><h3>Prepress &amp; Press Technician</h3><span class="org">IBSA · Greater London</span><p>CTP, preflight, colour management and quality control.</p></div></div>
+      <div class="tl-item"><span class="yr">1997–2003</span><span class="line"></span><div class="c"><h3>Prepress Specialist</h3><span class="org">DTP Associates Limited · Bristol</span><p>Technical consultant and trainer to UK design studios.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <p class="kick">Skills &amp; credentials</p>
+    <h2>Endorsed by the people I’ve worked with</h2>
+    <div class="skillwrap">
+      <div class="sk"><h3>People &amp; learning</h3><ul><li>Training Program Development</li><li>Talent Development</li><li>Training &amp; Development (HR)</li><li>Intercultural Communication</li><li>Cross-Cultural Communication</li></ul></div>
+      <div class="sk"><h3>Leadership &amp; strategy</h3><ul><li>Global Cross-Functional Team Leadership</li><li>Stakeholder Management</li><li>Leveraging Strategic Partnerships</li><li>Strategic Consulting</li><li>IBM Enterprise Design Thinking</li></ul></div>
+      <div class="sk"><h3>Operations &amp; quality</h3><ul><li>SOP Development</li><li>Global Operations</li><li>Process Auditing</li><li>Workflow Optimisation</li><li>Quality Management</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="join">
+  <div class="wrap">
+    <h2>Let’s work together</h2>
+    <p>Available for consulting and leadership roles across the UK, with remote and on-site support worldwide.</p>
+    <a class="btn btn-clay" href="https://www.linkedin.com/in/luke-norman-a7023b115/" target="_blank" rel="noopener">Connect on LinkedIn</a>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© 2026 Luke Norman</span><span>UK · Portugal · Worldwide</span></div></footer>
+</body>
+</html>
