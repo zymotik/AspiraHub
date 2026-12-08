@@ -17,6 +17,7 @@
 :root{--paper:#f5f3ef;--ink:#0a0a0a;--grey:#535250;--soft:#e9e7e3;--night:#080f16;--green:#0c330d;--line:#dcd9d3}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
 body{font-family:"Inter Tight",system-ui,sans-serif;background:var(--paper);color:var(--ink);font-size:18px;line-height:1.55}
 a{color:inherit}
 img{display:block;max-width:100%}
@@ -101,7 +102,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 @media(max-width:960px){
   .nav nav{display:none}
   .hero .wrap,.two,.green .grid{grid-template-columns:1fr}
-  .wall{grid-template-rows:repeat(2,160px)}
+  .wall{grid-template-columns:1fr 1fr;grid-template-rows:180px 180px}
+  .wall .t.tall{grid-row:auto}
   .row{grid-template-columns:1fr;gap:4px}
   .s{min-height:0;padding:84px 0}
   .acts .btn{width:100%}

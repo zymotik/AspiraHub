@@ -18,6 +18,7 @@
 :root{--grey:#ececea;--ink:#141414;--orange:#e56a27;--orange-l:#ee8934;--wine:#8a272f;--cream:#f7f1ea;--muted:#5d5a56}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
 body{font-family:Archivo,system-ui,sans-serif;font-stretch:100%;color:var(--ink);background:#fff;font-size:18px;line-height:1.55}
 a{color:inherit}
 img{display:block;max-width:100%}
@@ -38,7 +39,7 @@ h2{font-size:clamp(2.1rem,5vw,4.4rem);margin-bottom:24px}
 .btn-w:hover{background:var(--cream)}
 .btn-k{border:1.5px solid var(--ink)}
 .btn-k:hover{background:var(--ink);color:#fff}
-header{position:fixed;top:0;left:0;right:0;z-index:30;padding:20px 0}
+header{position:absolute;top:0;left:0;right:0;z-index:30;padding:20px 0}
 .nav{display:flex;justify-content:space-between;align-items:center}
 .round{display:flex;gap:10px}
 .round a{width:46px;height:46px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;text-decoration:none;font-weight:700;font-stretch:125%;transition:transform .15s}
@@ -80,7 +81,7 @@ header{position:fixed;top:0;left:0;right:0;z-index:30;padding:20px 0}
 .exp{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
 .exp p.intro{font-size:1.2rem;color:#33312e}
 .list{border-top:1.5px solid var(--ink)}
-.list div{display:grid;grid-template-columns:120px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid #d8d4cf}
+.list>div{display:grid;grid-template-columns:120px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid #d8d4cf}
 .list .y{font-stretch:125%;font-weight:700}
 .list b{display:block;font-weight:600}
 .list span{color:var(--muted);font-size:.95rem}
@@ -101,6 +102,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:960px){
   .pills{display:none}
   .cards{grid-template-columns:1fr 1fr}
+  h1{font-size:clamp(2rem,10vw,3rem)}
+  .list>div{grid-template-columns:80px 1fr}
   .exp{grid-template-columns:1fr;gap:32px}
   .field{grid-template-columns:repeat(8,1fr)}
   .s,.statement{min-height:0;padding:84px 0}

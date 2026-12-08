@@ -18,6 +18,7 @@
 :root{--ink:#0f1941;--text:#3f4767;--blue:#2175d9;--blue-d:#1a5fb4;--pale:#e9f1fb;--lime:#dcf05a;--line:#dbe4f1;--white:#fff;--r:24px}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
 body{font-family:"Hanken Grotesk",system-ui,sans-serif;color:var(--text);background:#fff;font-size:18px;line-height:1.6}
 a{color:inherit}
 img{display:block;max-width:100%}
@@ -123,6 +124,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}[data-enter]>*{opacity:1;transform:none}}
 @media(max-width:960px){
   .links{display:none}
+  .nav .btn{min-height:42px;padding:0 16px;font-size:.92rem}
+  .logo{font-size:1.15rem}
   .hero .wrap,.split,.split.rev,.close .box{grid-template-columns:1fr;gap:40px}
   .split.rev .media{order:0}
   .cards,.compare{grid-template-columns:1fr}

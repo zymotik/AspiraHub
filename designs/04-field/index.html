@@ -18,6 +18,7 @@
 :root{--deep:#1d2215;--olive:#272e1d;--moss:#4a5738;--beige:#e8e8df;--sand:#dadacc;--mint:#7fd6b4;--coral:#e07a5f;--teal:#2f6f73;--ink:#1d2215}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
 body{font-family:"DM Sans",system-ui,sans-serif;background:var(--deep);color:var(--beige);font-size:18px;line-height:1.6}
 a{color:inherit}
 img{display:block;max-width:100%}
@@ -26,7 +27,7 @@ img{display:block;max-width:100%}
 .skip:focus{left:12px}
 :focus-visible{outline:2px solid var(--mint);outline-offset:3px}
 h1,h2{font-family:Cormorant,Georgia,serif;font-weight:300;letter-spacing:.005em;line-height:1.05}
-h1{font-size:clamp(2.8rem,5.6vw,5rem);max-width:17ch}
+h1{font-size:clamp(2.8rem,5.6vw,5rem);max-width:22ch}
 h2{font-size:clamp(2.2rem,4vw,3.4rem);margin-bottom:18px}
 h3{font-weight:600;font-size:1.5rem;letter-spacing:.01em}
 .btn{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 26px;border-radius:999px;text-decoration:none;font-weight:600;transition:transform .15s,background .2s,color .2s}
@@ -80,6 +81,10 @@ header{position:absolute;top:0;left:0;right:0;z-index:20}
 .q2{right:0;top:calc(22% + 110px);background:var(--mint);border-radius:0 0 0 110px}
 .q3{left:0;bottom:8%;background:var(--coral);border-radius:0 110px 0 0}
 /* services */
+.svchead{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.svcph{border-radius:0 140px 0 0;overflow:hidden;aspect-ratio:2/1}
+.svcph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.svcph:hover img{transform:scale(1.03)}
 .svc{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-top:1px solid rgba(232,232,223,.2);margin-top:36px}
 .svc div{padding:34px 34px 34px 0;border-bottom:1px solid rgba(232,232,223,.2)}
 .svc div:nth-child(odd){border-right:1px solid rgba(232,232,223,.2)}
@@ -105,7 +110,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:960px){
   .nav nav{display:none}
   .row{grid-template-columns:1fr 1fr}
-  .pair,.svc{grid-template-columns:1fr}
+  .pair,.svc,.svchead{grid-template-columns:1fr}
+  .svchead{gap:24px}
   .svc div,.svc div:nth-child(even){padding:26px 0;border-right:none}
   .tl div{grid-template-columns:1fr;gap:2px}
   .q{display:none}
@@ -169,7 +175,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section class="s" id="services">
   <div class="wrap">
-    <h2>Four services for organisations and their teams.</h2>
+    <div class="svchead"><h2>Four services for organisations and their teams.</h2><div class="svcph"><img src="https://images.unsplash.com/photo-1758876203324-8ec35719f7a7?w=1200&q=80&auto=format&fit=crop" alt="Two colleagues sorting ideas on a wall of sticky notes" width="1200" height="600" data-source="stand-in" loading="lazy"></div></div>
     <div class="svc">
       <div><h3>Training architecture</h3><p>Adult learning frameworks and programmes from headquarters to every regional office.</p></div>
       <div><h3>Talent development</h3><p>Localised onboarding and advanced training that lift skills and professional standards.</p></div>
