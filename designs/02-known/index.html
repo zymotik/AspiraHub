@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-type="service">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke Norman | Training and organisational development for global teams</title>
+<meta name="description" content="Luke Norman designs training, onboarding and SOPs for organisations with teams in many countries. 20+ years, 70 countries. Available in the UK and worldwide.">
+<meta name="page-type" content="service"><meta name="site-kind" content="other">
+<meta name="theme-color" content="#080f16">
+<meta property="og:title" content="Luke Norman, training and organisational development">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400&display=swap" rel="stylesheet">
+<!-- Design 02 "Known". Studied: Kajabi (warm off-white, near-black, tight grotesk at 600, square black buttons,
+     figure row under the hero, black feature bands) and Wealthsimple (dark hero beside a wall of photographs,
+     floating pill navigation, very large serif word list, deep green band). Photographs are Unsplash stand-ins. -->
+<style>
+:root{--paper:#f5f3ef;--ink:#0a0a0a;--grey:#535250;--soft:#e9e7e3;--night:#080f16;--green:#0c330d;--line:#dcd9d3}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Inter Tight",system-ui,sans-serif;background:var(--paper);color:var(--ink);font-size:18px;line-height:1.55}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{width:min(1280px,100% - 48px);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:10px 16px;z-index:99}
+.skip:focus{left:12px}
+:focus-visible{outline:3px solid #6ea8ff;outline-offset:3px}
+h1,h2,h3{font-weight:600;letter-spacing:-.03em;line-height:1.05}
+h1{font-size:clamp(2.6rem,5vw,4.3rem)}
+h2{font-size:clamp(2rem,3.4vw,3rem);margin-bottom:18px}
+h3{font-size:1.35rem;letter-spacing:-.015em;margin-bottom:6px}
+.serif{font-family:Newsreader,Georgia,serif;font-weight:400;letter-spacing:-.02em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;text-decoration:none;font-weight:500;border-radius:2px;transition:transform .15s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.98)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:#2a2a2a}
+.btn-light{background:#fff;color:var(--ink);border-radius:999px}
+.btn-light:hover{background:var(--paper)}
+.u{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat;transition:background-size .25s;padding-bottom:2px}
+.u:hover{background-size:100% 1.5px}
+/* floating nav */
+header{position:fixed;top:14px;left:0;right:0;z-index:30}
+.nav{display:flex;align-items:center;justify-content:space-between;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-radius:999px;padding:8px 8px 8px 26px;box-shadow:0 6px 24px rgba(0,0,0,.08)}
+.brand{font-family:Newsreader,serif;font-size:1.35rem;text-decoration:none}
+.nav nav{display:flex;gap:28px;font-size:.95rem}
+.nav nav a{text-decoration:none}
+.nav .btn{min-height:42px;border-radius:999px;padding:0 20px}
+/* hero */
+.hero{background:var(--night);color:#fff;min-height:100vh;display:flex;align-items:center;padding:120px 0 64px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}
+.hero p.sub{color:#c9c6c4;font-size:1.2rem;margin:22px 0 34px;max-width:36ch}
+.acts{display:flex;gap:22px;align-items:center;flex-wrap:wrap}
+.acts .u{color:#fff}
+.figs{display:flex;gap:44px;margin-top:52px;flex-wrap:wrap}
+.figs b{display:block;font-size:1.7rem;font-weight:600;letter-spacing:-.03em}
+.figs span{color:#9d9a98;font-size:.92rem}
+.wall{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,240px);gap:14px}
+.wall .t{border-radius:14px;overflow:hidden;background:#1a222b}
+.wall .t.tall{grid-row:span 2}
+.wall img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.wall .t:hover img{transform:scale(1.03)}
+/* sections */
+.s{min-height:90vh;display:flex;align-items:center;padding:110px 0}
+.words{text-align:center}
+.words h2{font-family:"Inter Tight";font-size:1rem;letter-spacing:.12em;text-transform:uppercase;color:var(--grey);font-weight:500;margin-bottom:28px}
+.words ul{list-style:none}
+.words li{font-family:Newsreader,serif;font-size:clamp(3rem,8.4vw,7.4rem);line-height:1.04;letter-spacing:-.03em;color:#c8c4bd;transition:color .35s}
+.words li.on,.words li:hover{color:var(--ink)}
+.words p{max-width:560px;margin:34px auto 0;color:var(--grey)}
+.black{background:var(--ink);color:#fff}
+.black p{color:#b5b3b0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.photo{border-radius:14px;overflow:hidden;aspect-ratio:4/3.4}
+.photo img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.photo:hover img{transform:scale(1.03)}
+.list{list-style:none;margin-top:30px;border-top:1px solid #2a2a2a}
+.list li{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid #2a2a2a}
+.list li::before{content:"✓";color:#fff;font-weight:600}
+.list b{color:#fff;font-weight:500}
+.rows{border-top:1px solid var(--line);margin-top:36px}
+.row{display:grid;grid-template-columns:160px 1.2fr 1fr;gap:28px;padding:26px 0;border-bottom:1px solid var(--line);transition:background .2s}
+.row:hover{background:var(--soft)}
+.row .y{color:var(--grey)}
+.row b{font-weight:600}
+.row span{color:var(--grey)}
+.green{background:var(--green);color:#e7efe5}
+.green h2{color:#fff}
+.green .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:72px;align-items:center}
+.avail{display:grid;gap:14px}
+.avail div{display:flex;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.18);padding-bottom:14px}
+.avail b{font-weight:500;color:#fff}
+.green .btn-light{margin-top:30px}
+.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.skills span{background:#fff;border:1px solid var(--line);padding:9px 16px;border-radius:999px;font-size:.95rem}
+footer{background:var(--ink);color:#8b8986;padding:30px 0;font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+[data-enter]>*{opacity:0;transform:translateY(18px);animation:in .9s cubic-bezier(.2,.7,.2,1) forwards}
+[data-enter]>*:nth-child(2){animation-delay:.12s}[data-enter]>*:nth-child(3){animation-delay:.24s}[data-enter]>*:nth-child(4){animation-delay:.36s}
+@keyframes in{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}[data-enter]>*{opacity:1;transform:none}.words li{color:var(--ink)}}
+@media(max-width:960px){
+  .nav nav{display:none}
+  .hero .wrap,.two,.green .grid{grid-template-columns:1fr}
+  .wall{grid-template-rows:repeat(2,160px)}
+  .row{grid-template-columns:1fr;gap:4px}
+  .s{min-height:0;padding:84px 0}
+  .acts .btn{width:100%}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#">Luke Norman</a>
+    <nav aria-label="Main"><a class="u" href="#services">Services</a><a class="u" href="#method">Method</a><a class="u" href="#experience">Experience</a><a class="u" href="#contact">Availability</a></nav>
+    <a class="btn btn-dark" href="https://www.linkedin.com/in/luke-norman-a7023b115/" target="_blank" rel="noopener">Message Luke</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <div data-enter>
+      <h1>Training and organisational development for global teams.</h1>
+      <p class="sub">Learning strategy, onboarding and SOPs for organisations that work across countries. Based in Portugal, available in the UK and worldwide.</p>
+      <div class="acts"><a class="btn btn-light" href="https://www.linkedin.com/in/luke-norman-a7023b115/" target="_blank" rel="noopener">Message Luke on LinkedIn</a><a class="u" href="#services">See services</a></div>
+      <div class="figs"><div><b>20+</b><span>years of experience</span></div><div><b>1,500+</b><span>people supported</span></div><div><b>70</b><span>countries</span></div></div>
+    </div>
+    <div class="wall" data-enter>
+      <div class="t tall"><img src="https://images.unsplash.com/photo-1598520106830-8c45c2035460?w=700&q=80&auto=format&fit=crop" alt="A hand drawing a process diagram on a glass board" width="700" height="980" data-source="stand-in"></div>
+      <div class="t"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=80&auto=format&fit=crop" alt="Three colleagues laughing together at a table" width="600" height="480" data-source="stand-in"></div>
+      <div class="t tall"><img src="https://images.unsplash.com/photo-1527689368864-3a821dbccc34?w=700&q=80&auto=format&fit=crop" alt="Two women reviewing work on a laptop" width="700" height="980" data-source="stand-in"></div>
+      <div class="t"><img src="https://images.unsplash.com/photo-1573167507387-6b4b98cb7c13?w=600&q=80&auto=format&fit=crop" alt="A team at a conference table listening to a colleague" width="600" height="480" data-source="stand-in"></div>
+    </div>
+  </div>
+</section>
+
+<section class="s words" id="services">
+  <div class="wrap">
+    <h2>Five services, one consultant</h2>
+    <ul id="wordlist">
+      <li>Learning strategy</li><li>Onboarding</li><li>SOPs and audits</li><li>Team coaching</li><li>Change support</li>
+    </ul>
+    <p>Each one can be booked alone or as part of a full programme for a team, a region or the whole organisation.</p>
+  </div>
+</section>
+
+<section class="s black" id="method">
+  <div class="wrap two">
+    <div class="photo"><img src="https://images.unsplash.com/photo-1758873269035-aae0e1fd3422?w=1200&q=80&auto=format&fit=crop" alt="A team planning around a whiteboard in an office" width="1200" height="1020" data-source="stand-in" loading="lazy"></div>
+    <div>
+      <h2>One method for teams in many languages.</h2>
+      <p>Most training is written at head office and translated late. I build it with regional teams from the start, so it works in Lisbon, Nairobi and Manila on the same day.</p>
+      <ul class="list">
+        <li><div><b>Find the real bottleneck.</b> Time on site with the people doing the work.</div></li>
+        <li><div><b>Write for translation.</b> Plain language, clear visuals, one standard.</div></li>
+        <li><div><b>Train the trainers.</b> Your managers run it after I leave.</div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="experience">
+  <div class="wrap">
+    <h2>Experience across 29 years.</h2>
+    <p style="color:var(--grey);max-width:620px">From desktop publishing in Bristol to leading training for a network that publishes in more than 1,000 languages.</p>
+    <div class="rows">
+      <div class="row"><span class="y">2020 – now</span><b>Global Training &amp; Organisational Development Manager</b><span>WTBS · Remote, Portugal</span></div>
+      <div class="row"><span class="y">2012 – 2020</span><b>Global Operations &amp; Training Consultant</b><span>WTBS · London and four continents</span></div>
+      <div class="row"><span class="y">2007 – 2012</span><b>Production Specialist &amp; Project Lead</b><span>IBSA · Greater London</span></div>
+      <div class="row"><span class="y">2003 – 2007</span><b>Prepress and Press Technician</b><span>IBSA · Greater London</span></div>
+      <div class="row"><span class="y">1997 – 2003</span><b>Prepress Specialist</b><span>DTP Associates · Bristol</span></div>
+    </div>
+    <div class="skills"><span>Training Program Development</span><span>Talent Development</span><span>SOP Development</span><span>Intercultural Communication</span><span>Stakeholder Management</span><span>Process Auditing</span><span>Quality Management</span><span>IBM Enterprise Design Thinking</span></div>
+  </div>
+</section>
+
+<section class="s green" id="contact">
+  <div class="wrap grid">
+    <div>
+      <h2>Availability for 2027 projects and roles.</h2>
+      <p>Consulting, programme design or a senior L&amp;D role. Remote by default, on site in the UK and Europe.</p>
+      <a class="btn btn-light" href="https://www.linkedin.com/in/luke-norman-a7023b115/" target="_blank" rel="noopener">Message Luke on LinkedIn</a>
+    </div>
+    <div class="avail">
+      <div><span>United Kingdom</span><b>On site or hybrid</b></div>
+      <div><span>Europe</span><b>On site or remote</b></div>
+      <div><span>Worldwide</span><b>Remote</b></div>
+      <div><span>Time zone</span><b>GMT / WET</b></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>© 2026 Luke Norman</span><span>Photographs: Unsplash, stand-ins until Luke’s own are supplied</span></div></footer>
+<script>
+// Dealt moment: the service words darken one by one as the list scrolls through the middle of the screen.
+(function(){const items=[...document.querySelectorAll('#wordlist li')];if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+function f(){const mid=innerHeight*.55;let a=-1;items.forEach((li,i)=>{const r=li.getBoundingClientRect();if(r.top<mid)a=i});items.forEach((li,i)=>li.classList.toggle('on',i<=a))}
+addEventListener('scroll',f,{passive:true});f()})();
+</script>
+</body>
+</html>

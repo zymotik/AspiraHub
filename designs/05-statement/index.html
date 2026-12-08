@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-type="service">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke Norman | Training for global teams, UK and worldwide</title>
+<meta name="description" content="Training and organisational development consultant. 20+ years, 1,500+ people, 70 countries. Available for UK and international projects.">
+<meta name="page-type" content="service"><meta name="site-kind" content="other">
+<meta name="theme-color" content="#e56a27">
+<meta property="og:title" content="Luke Norman, training for global teams">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=GFS+Neohellenic&display=swap" rel="stylesheet">
+<!-- Design 05 "Statement". Studied: Aramco CBA "Shoot for the future" (light grey ground with a field of
+     raised tiles, very large wide uppercase headings, centred layout, round buttons) and Penelope
+     (saturated orange grounds, a large classical statement that darkens word by word, white pill buttons,
+     deep wine accent). Photographs are Unsplash stand-ins. -->
+<style>
+:root{--grey:#ececea;--ink:#141414;--orange:#e56a27;--orange-l:#ee8934;--wine:#8a272f;--cream:#f7f1ea;--muted:#5d5a56}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Archivo,system-ui,sans-serif;font-stretch:100%;color:var(--ink);background:#fff;font-size:18px;line-height:1.55}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{width:min(1240px,100% - 48px);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:10px 16px;z-index:99}
+.skip:focus{left:12px}
+:focus-visible{outline:3px solid var(--wine);outline-offset:3px}
+.wide{font-stretch:125%;font-weight:700;text-transform:uppercase;letter-spacing:-.01em;line-height:.95}
+h1{font-size:clamp(2.6rem,7.2vw,6.6rem)}
+h2{font-size:clamp(2.1rem,5vw,4.4rem);margin-bottom:24px}
+.label{font-stretch:110%;font-weight:600;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;text-decoration:none;font-weight:600;font-stretch:110%;font-size:.92rem;letter-spacing:.06em;text-transform:uppercase;transition:transform .15s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.98)}
+.btn-o{background:var(--orange);color:#fff}
+.btn-o:hover{background:#cf5a1b}
+.btn-w{background:#fff;color:var(--orange)}
+.btn-w:hover{background:var(--cream)}
+.btn-k{border:1.5px solid var(--ink)}
+.btn-k:hover{background:var(--ink);color:#fff}
+header{position:fixed;top:0;left:0;right:0;z-index:30;padding:20px 0}
+.nav{display:flex;justify-content:space-between;align-items:center}
+.round{display:flex;gap:10px}
+.round a{width:46px;height:46px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;text-decoration:none;font-weight:700;font-stretch:125%;transition:transform .15s}
+.round a:hover{transform:translateY(-2px)}
+.pills{display:flex;gap:8px;background:#fff;border-radius:999px;padding:6px;box-shadow:0 4px 18px rgba(0,0,0,.08)}
+.pills a{text-decoration:none;font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:10px 16px;border-radius:999px;transition:background .2s}
+.pills a:hover{background:var(--grey)}
+/* hero with tile field */
+.hero{position:relative;min-height:100vh;background:radial-gradient(ellipse at 50% 40%,#fbfbfa 0%,var(--grey) 70%);display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden;padding:120px 0 80px}
+.field{position:absolute;inset:-20% -10% -10%;transform:perspective(1100px) rotateX(58deg) rotateZ(-28deg);display:grid;grid-template-columns:repeat(14,1fr);gap:18px;opacity:.9}
+.field i{aspect-ratio:1;background:#f9f9f8;border-radius:6px;box-shadow:0 10px 0 #d9d9d6,0 22px 30px rgba(0,0,0,.06)}
+.field i.on{background:var(--orange-l);box-shadow:0 10px 0 #c7581b,0 22px 30px rgba(229,106,39,.2);animation:rise 4s ease-in-out infinite}
+.field i.on:nth-child(3n){animation-delay:-1.3s}.field i.on:nth-child(4n){animation-delay:-2.6s}
+@keyframes rise{50%{transform:translateY(-12px)}}
+.hero .wrap{position:relative;z-index:1}
+.hero::before{content:"";position:absolute;left:50%;top:50%;width:min(1100px,96vw);height:70%;transform:translate(-50%,-50%);background:radial-gradient(ellipse at center,rgba(246,246,244,.94) 0%,rgba(246,246,244,.82) 45%,rgba(246,246,244,0) 72%);z-index:1}
+.hero .label{margin-bottom:22px;color:var(--muted)}
+.hero p{max-width:540px;margin:26px auto 34px;font-size:1.15rem;color:#33312e}
+.acts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.scroll{position:absolute;left:24px;bottom:22px;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);z-index:1}
+/* statement */
+.statement{background:var(--orange);color:#fff;min-height:100vh;display:flex;align-items:center;padding:110px 0}
+.statement .label{margin-bottom:28px;color:rgba(255,255,255,.75)}
+.say{font-family:"GFS Neohellenic",Georgia,serif;font-size:clamp(2rem,4.3vw,3.9rem);line-height:1.18;letter-spacing:.01em}
+.say span{color:rgba(33,20,12,.22);transition:color .35s}
+.say span.on{color:#fff}
+/* services */
+.s{min-height:100vh;display:flex;align-items:center;padding:110px 0}
+.cream{background:var(--cream)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:44px;flex-wrap:wrap}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{text-decoration:none;display:block}
+.card .ph{border-radius:20px;overflow:hidden;aspect-ratio:3/4;margin-bottom:18px;background:#eadfd3}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover img{transform:scale(1.03)}
+.card h3{font-stretch:115%;font-weight:700;text-transform:uppercase;font-size:1.05rem;letter-spacing:.02em;margin-bottom:6px}
+.card p{color:var(--muted);font-size:.98rem}
+/* experience */
+.exp{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.exp p.intro{font-size:1.2rem;color:#33312e}
+.list{border-top:1.5px solid var(--ink)}
+.list div{display:grid;grid-template-columns:120px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid #d8d4cf}
+.list .y{font-stretch:125%;font-weight:700}
+.list b{display:block;font-weight:600}
+.list span{color:var(--muted);font-size:.95rem}
+.figs{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:36px}
+.figs div{background:var(--grey);border-radius:20px;padding:26px}
+.figs b{display:block;font-stretch:125%;font-weight:800;font-size:2.4rem;line-height:1;color:var(--orange)}
+.wine{background:var(--wine);color:#f6e7e4;text-align:center}
+.wine h2{color:#fff}
+.wine p{max-width:560px;margin:0 auto 34px;font-size:1.15rem}
+.wine .where{display:flex;justify-content:center;gap:12px;margin-top:40px;flex-wrap:wrap}
+.wine .where span{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:10px 18px;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
+footer{background:var(--ink);color:#9a9792;padding:26px 0;font-size:.86rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+[data-enter]>*{opacity:0;transform:translateY(18px);animation:in .9s cubic-bezier(.2,.7,.2,1) forwards}
+[data-enter]>*:nth-child(2){animation-delay:.12s}[data-enter]>*:nth-child(3){animation-delay:.24s}[data-enter]>*:nth-child(4){animation-delay:.36s}
+@keyframes in{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}[data-enter]>*{opacity:1;transform:none}.say span{color:#fff}}
+@media(max-width:960px){
+  .pills{display:none}
+  .cards{grid-template-columns:1fr 1fr}
+  .exp{grid-template-columns:1fr;gap:32px}
+  .field{grid-template-columns:repeat(8,1fr)}
+  .s,.statement{min-height:0;padding:84px 0}
+  .acts .btn{width:100%}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap nav">
+    <div class="round"><a href="#" aria-label="Luke Norman, home">LN</a></div>
+    <nav class="pills" aria-label="Main"><a href="#about">About</a><a href="#services">Services</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="field" aria-hidden="true" id="field"></div>
+  <div class="wrap" data-enter>
+    <p class="label">Training and organisational development consultant</p>
+    <h1 class="wide">Training for<br>global teams</h1>
+    <p>Learning strategy, SOPs and team development for organisations in many countries. 20+ years, 70 countries, available in the UK and worldwide.</p>
+    <div class="acts"><a class="btn btn-o" href="https://www.linkedin.com/in/luke-norman-a7023b115/" target="_blank" rel="noopener">Message Luke on LinkedIn</a><a class="btn btn-k" href="#services">See services</a></div>
+  </div>
+  <span class="scroll">↓ Scroll to read</span>
+</section>
+
+<section class="statement" id="about">
+  <div class="wrap">
+    <p class="label">About Luke</p>
+    <p class="say" id="say">I am an operations and talent development leader with over 20 years of experience. I build training, standards and teams that work across countries and languages, and I focus on simple systems that work for the people who use them.</p>
+  </div>
+</section>
+
+<section class="s cream" id="services">
+  <div class="wrap">
+    <div class="head"><h2 class="wide" style="margin:0">Four<br>services</h2><a class="btn btn-o" href="https://www.linkedin.com/in/luke-norman-a7023b115/" target="_blank" rel="noopener">Message Luke on LinkedIn</a></div>
+    <div class="cards">
+      <a class="card" href="#experience"><div class="ph"><img src="https://images.unsplash.com/photo-1664382953481-141e97ad9825?w=700&q=80&auto=format&fit=crop" alt="A trainer leading a small group discussion" width="700" height="930" data-source="stand-in" loading="lazy"></div><h3>Training programmes</h3><p>Adult learning frameworks and materials for every region.</p></a>
+      <a class="card" href="#experience"><div class="ph"><img src="https://images.unsplash.com/photo-1573164574511-73c773193279?w=700&q=80&auto=format&fit=crop" alt="Colleagues working together at a long table" width="700" height="930" data-source="stand-in" loading="lazy"></div><h3>Talent development</h3><p>Localised onboarding and advanced skills training.</p></a>
+      <a class="card" href="#experience"><div class="ph"><img src="https://images.unsplash.com/photo-1598520106830-8c45c2035460?w=700&q=80&auto=format&fit=crop" alt="A hand drawing a process map on a glass board" width="700" height="930" data-source="stand-in" loading="lazy"></div><h3>SOPs and audits</h3><p>Standards and quality checks that hold at scale.</p></a>
+      <a class="card" href="#experience"><div class="ph"><img src="https://images.unsplash.com/photo-1758691737124-05c5bffe46f0?w=700&q=80&auto=format&fit=crop" alt="A team gathered around a laptop discussing a plan" width="700" height="930" data-source="stand-in" loading="lazy"></div><h3>Team communication</h3><p>Practices that bridge languages and cultures.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="experience">
+  <div class="wrap exp">
+    <div>
+      <h2 class="wide">29 years of practice</h2>
+      <p class="intro">From prepress in Bristol to leading global training for a network that publishes in 1,000+ languages across 240 countries and territories.</p>
+      <div class="figs"><div><b>1,500+</b>people supported</div><div><b>70</b>countries</div></div>
+    </div>
+    <div class="list">
+      <div><span class="y">2020–</span><div><b>Global Training &amp; OD Manager</b><span>WTBS · Remote, Portugal</span></div></div>
+      <div><span class="y">2012</span><div><b>Global Operations &amp; Training Consultant</b><span>WTBS · London and four continents</span></div></div>
+      <div><span class="y">2007</span><div><b>Production Specialist &amp; Project Lead</b><span>IBSA · Greater London</span></div></div>
+      <div><span class="y">2003</span><div><b>Prepress and Press Technician</b><span>IBSA · Greater London</span></div></div>
+      <div><span class="y">1997</span><div><b>Prepress Specialist</b><span>DTP Associates · Bristol</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="s wine" id="contact">
+  <div class="wrap">
+    <h2 class="wide">Available<br>in 2027</h2>
+    <p>Consulting projects, programme design or a senior L&amp;D role. Remote by default, on site in the UK and Europe.</p>
+    <a class="btn btn-w" href="https://www.linkedin.com/in/luke-norman-a7023b115/" target="_blank" rel="noopener">Message Luke on LinkedIn</a>
+    <div class="where"><span>United Kingdom</span><span>Europe</span><span>Worldwide, remote</span><span>GMT / WET</span></div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>© 2026 Luke Norman</span><span>Photographs: Unsplash, stand-ins until Luke’s own are supplied</span></div></footer>
+<script>
+// Tile field: a few raised orange tiles stand for the regions Luke has worked in.
+(function(){const f=document.getElementById('field');const on=new Set([17,22,33,38,47,51,60,66,75,89,94,103]);let h='';for(let i=0;i<140;i++)h+='<i'+(on.has(i)?' class="on"':'')+'></i>';f.innerHTML=h})();
+// Dealt moment: the statement darkens word by word as it scrolls through the screen.
+(function(){const el=document.getElementById('say');const words=el.textContent.trim().split(/\s+/);el.innerHTML=words.map(w=>'<span>'+w+'</span> ').join('');const spans=[...el.querySelectorAll('span')];
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+function f(){const r=el.getBoundingClientRect();const p=Math.min(1,Math.max(0,(innerHeight*.85-r.top)/(r.height+innerHeight*.35)));const n=Math.round(p*spans.length);spans.forEach((s,i)=>s.classList.toggle('on',i<n))}
+addEventListener('scroll',f,{passive:true});f()})();
+</script>
+</body>
+</html>
