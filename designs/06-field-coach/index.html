@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-type="service">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luke Norman | Training and team coaching for global organisations</title>
+<meta name="description" content="Training, onboarding and team coaching from Luke Norman. 20+ years with teams in 70 countries. Available in the UK and worldwide.">
+<meta name="page-type" content="service"><meta name="site-kind" content="other">
+<meta name="theme-color" content="#1d2215">
+<meta property="og:title" content="Luke Norman, training and team coaching">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@300;400;500&family=DM+Sans:opsz,wght@9..40,100;9..40,300;9..40,400;9..40,600&display=swap" rel="stylesheet">
+<!-- Design 06 "Field Coach". Structure, sections and behaviour of Design 03 "Coach" (sticky header, split hero
+     with facts, consultant profile card, six photo service tiles, check list "difference", five-step timeline,
+     availability close) dressed in the look of Design 04 "Field" (deep olive and beige grounds, light Cormorant
+     serif headings, DM Sans body, thin uppercase labels, mint accents, pill buttons with arrows, photos with one
+     large rounded corner, quarter-circle shapes, vertical availability tab). Photographs are Unsplash stand-ins. -->
+<style>
+:root{--deep:#1d2215;--olive:#272e1d;--moss:#4a5738;--beige:#e8e8df;--sand:#dadacc;--mint:#7fd6b4;--coral:#e07a5f;--teal:#2f6f73;--ink:#1d2215;--body:#2c3124;--soft:#c3c3b4;--line-d:rgba(232,232,223,.18);--line-l:rgba(29,34,21,.16)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{font-family:"DM Sans",system-ui,sans-serif;background:var(--deep);color:var(--beige);font-size:18px;line-height:1.6}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{width:min(1240px,100% - 48px);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:8px;background:var(--beige);color:var(--ink);padding:10px 16px;z-index:99}
+.skip:focus{left:12px}
+:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+h1,h2{font-family:Cormorant,Georgia,serif;font-weight:300;letter-spacing:.005em;line-height:1.04}
+h1{font-size:clamp(3rem,6.4vw,5.6rem)}
+h2{font-size:clamp(2.3rem,4vw,3.5rem);margin-bottom:18px}
+h3{font-family:Cormorant,Georgia,serif;font-weight:500;font-size:1.75rem;line-height:1.1;margin-bottom:6px}
+.kick{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--mint);margin-bottom:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:0 26px;border-radius:999px;text-decoration:none;font-weight:600;border:1px solid transparent;transition:transform .15s,background .2s,color .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.98)}
+.btn span{transition:transform .2s}.btn:hover span{transform:translateX(4px)}
+.btn-pill{background:var(--beige);color:var(--ink)}
+.btn-pill:hover{background:#fff}
+.btn-mint{background:var(--mint);color:var(--ink)}
+.btn-mint:hover{background:#9be3c7}
+.btn-line{border-color:rgba(232,232,223,.5);color:var(--beige)}
+.btn-line:hover{border-color:var(--beige)}
+.btn-dark{background:var(--deep);color:var(--beige)}
+.btn-dark:hover{background:var(--moss)}
+.btn-line-d{border-color:rgba(29,34,21,.45);color:var(--ink)}
+.btn-line-d:hover{border-color:var(--ink)}
+.u{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .25s}
+.u:hover{background-size:100% 1px}
+.tab{position:fixed;right:0;top:50%;transform:translateY(-50%);writing-mode:vertical-rl;background:var(--mint);color:var(--ink);padding:18px 12px;border-radius:8px 0 0 8px;font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;z-index:30;transition:padding .2s}
+.tab:hover{padding-right:16px}
+/* header: sticky like 03, styled like 04 */
+header{background:rgba(29,34,21,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line-d);position:sticky;top:0;z-index:20}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.mark{display:flex;align-items:center;gap:12px;text-decoration:none;font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;line-height:1.25}
+.mark svg{width:38px;height:38px}
+.nav nav{display:flex;gap:30px;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+.nav nav a{opacity:.85}.nav nav a:hover{opacity:1}
+.nav .btn{min-height:42px;padding:0 20px;font-size:.92rem}
+/* hero */
+.hero{min-height:calc(100vh - 76px);display:flex;align-items:center;padding:72px 0;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:64px;align-items:center;position:relative;z-index:1}
+.hero p{font-size:1.25rem;max-width:36ch;margin:24px 0 36px;color:#d6d6c9}
+.acts{display:flex;gap:14px;flex-wrap:wrap}
+.hero .ph{border-radius:0 160px 0 0;overflow:hidden;aspect-ratio:4/5}
+.hero .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.hero .ph:hover img{transform:scale(1.03)}
+.facts{display:flex;gap:0;margin-top:40px;border-top:1px solid var(--line-d);flex-wrap:wrap}
+.facts span{padding:16px 28px 0 0;margin-right:28px;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;border-right:1px solid var(--line-d)}
+.facts span:last-child{border-right:none;margin-right:0}
+.facts b{display:block;color:var(--mint);font-family:Cormorant,serif;font-weight:400;font-size:2.2rem;letter-spacing:0;text-transform:none;line-height:1.1}
+.q{position:absolute;width:110px;height:110px;pointer-events:none}
+.q1{right:110px;top:0;background:var(--teal);border-radius:0 0 0 110px}
+.q2{right:0;top:0;background:var(--mint);border-radius:0 0 110px 0}
+.q3{left:0;bottom:0;background:var(--coral);border-radius:0 110px 0 0}
+.s{min-height:90vh;display:flex;align-items:center;padding:110px 0;position:relative;overflow:hidden}
+.light{background:var(--beige);color:var(--body)}
+.light h2,.light h3{color:var(--ink)}
+.light .kick{color:var(--moss)}
+.olive{background:var(--olive)}
+/* profile card */
+.profile{border-left:2px solid var(--moss);background:#f2f2ea;border-radius:0 120px 0 0;display:grid;grid-template-columns:150px 1fr 330px;gap:40px;padding:44px 56px 44px 40px;transition:box-shadow .2s,transform .2s}
+.profile:hover{box-shadow:0 18px 44px rgba(29,34,21,.12);transform:translateY(-2px)}
+.avatar{width:150px;height:150px;border-radius:0 70px 0 0;background:var(--deep);color:var(--beige);display:grid;place-items:center;font-family:Cormorant,serif;font-size:3.4rem;font-weight:300;letter-spacing:.04em}
+.name{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.name h3{font-size:2.3rem;margin:0}
+.badge{font-size:.72rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:5px 12px;border-radius:999px;border:1px solid var(--moss);color:var(--moss)}
+.badge.g{background:var(--mint);border-color:var(--mint);color:var(--ink)}
+.meta{list-style:none;margin:16px 0;display:grid;gap:6px;font-size:1rem}
+.meta li{display:flex;gap:10px}
+.meta li::before{content:"";flex:none;width:7px;height:7px;margin-top:.62em;border-radius:50%;background:var(--teal)}
+.side{border-left:1px solid var(--line-l);padding-left:34px;display:flex;flex-direction:column;gap:12px}
+.side .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px}
+.side .nums b{display:block;font-family:Cormorant,serif;font-size:2rem;font-weight:500;color:var(--teal);line-height:1.1}
+.side .nums span{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+.side .btn{width:100%}
+/* services tiles */
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 32px;margin-top:44px}
+.tile{text-decoration:none;border-left:1px solid var(--line-d);padding-left:22px;display:block}
+.tile .im{aspect-ratio:16/10;overflow:hidden;border-radius:0 90px 0 0;margin-bottom:20px}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.tile:hover img{transform:scale(1.04)}
+.tile p{color:var(--soft);font-size:.98rem;margin-bottom:12px}
+.arrow{font-weight:600;font-size:.92rem;display:inline-flex;gap:8px;align-items:center;color:var(--mint)}
+.arrow span{transition:transform .2s}.tile:hover .arrow span{transform:translateX(4px)}
+/* difference */
+.diff{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.checks{list-style:none;display:grid;gap:0;margin-top:26px;border-top:1px solid var(--line-l)}
+.checks li{display:grid;grid-template-columns:40px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid var(--line-l)}
+.checks li::before{content:"";width:36px;height:36px;border-radius:50%;background:var(--deep) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-8' fill='none' stroke='%237fd6b4' stroke-width='2'/%3E%3C/svg%3E") center/20px no-repeat}
+.checks b{display:block;font-family:Cormorant,serif;font-weight:500;font-size:1.5rem;line-height:1.15;color:var(--ink)}
+.diff .ph{border-radius:0 160px 0 0;overflow:hidden;aspect-ratio:1/1}
+.diff .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.diff .ph:hover img{transform:scale(1.03)}
+/* timeline */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;margin-top:44px;border-top:1px solid var(--line-d)}
+.step{padding:28px 22px 8px 0;margin-right:22px;border-right:1px solid var(--line-d);position:relative}
+.step:last-child{border-right:none;margin-right:0}
+.step::before{content:"";position:absolute;top:-6px;left:0;width:11px;height:11px;border-radius:50%;background:var(--mint)}
+.step .y{display:block;color:var(--mint);font-family:Cormorant,serif;font-size:2.2rem;font-weight:400;line-height:1;margin-bottom:12px}
+.step b{display:block;font-weight:600;font-size:1rem;line-height:1.35;margin-bottom:6px}
+.step span{color:var(--soft);font-size:.9rem}
+/* close */
+.close .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center}
+.close p{color:#d6d6c9;font-size:1.2rem;margin-bottom:32px;max-width:40ch}
+.where{display:grid;gap:0;border-top:1px solid var(--line-d)}
+.where div{display:flex;justify-content:space-between;gap:16px;padding:20px 0;border-bottom:1px solid var(--line-d);font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.where b{color:var(--mint);font-weight:600}
+footer{border-top:1px solid var(--line-d);padding:28px 0;font-size:.86rem;color:#a9a99a}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+[data-enter]>*{opacity:0;transform:translateY(18px);animation:in 1s cubic-bezier(.2,.7,.2,1) forwards}
+[data-enter]>*:nth-child(2){animation-delay:.15s}[data-enter]>*:nth-child(3){animation-delay:.3s}[data-enter]>*:nth-child(4){animation-delay:.45s}
+@keyframes in{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}[data-enter]>*{opacity:1;transform:none}}
+@media(max-width:1000px){
+  .nav nav{display:none}
+  .hero .wrap,.diff,.close .grid{grid-template-columns:1fr}
+  .hero .wrap{gap:44px}
+  .hero .ph{aspect-ratio:4/3;border-radius:0 110px 0 0}
+  .profile{grid-template-columns:1fr;padding:32px 28px;border-radius:0 80px 0 0;gap:24px}
+  .side{border-left:none;padding-left:0;border-top:1px solid var(--line-l);padding-top:24px}
+  .avatar{width:96px;height:96px;font-size:2.2rem;border-radius:0 46px 0 0}
+  .tiles{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr;border-top:none;border-left:1px solid var(--line-d);margin-left:5px}
+  .step{border-right:none;margin-right:0;padding:0 0 28px 26px}
+  .step::before{top:6px;left:-6px}
+  .q{display:none}
+  .tab{display:none}
+  .s{min-height:0;padding:84px 0}
+}
+@media(max-width:640px){
+  .tiles{grid-template-columns:1fr}
+  .hero .btn{width:100%}
+  .facts span{padding-right:18px;margin-right:18px}
+  .nav .btn{padding:0 16px;font-size:.85rem}
+  .mark span{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<a class="tab" href="#contact">Available 2027</a>
+<header>
+  <div class="wrap nav">
+    <a class="mark" href="#"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="none" stroke="#e8e8df"/><path d="M14 11v18h12" fill="none" stroke="#e8e8df" stroke-width="1.6"/></svg><span>Luke Norman<br>Training &amp; OD</span></a>
+    <nav aria-label="Main"><a class="u" href="#profile">Profile</a><a class="u" href="#services">Services</a><a class="u" href="#difference">Approach</a><a class="u" href="#journey">Experience</a></nav>
+    <a class="btn btn-line" href="https://www.linkedin.com/in/luke-norman-a7023b115/" target="_blank" rel="noopener">Message Luke</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <div data-enter>
+      <p class="kick">Training &amp; organisational development</p>
+      <h1>Training and team coaching for global organisations.</h1>
+      <p>Programmes, onboarding and SOPs that work for teams in every country you operate in.</p>
+      <div class="acts"><a class="btn btn-pill" href="https://www.linkedin.com/in/luke-norman-a7023b115/" target="_blank" rel="noopener">Message Luke on LinkedIn <span>→</span></a><a class="btn btn-line" href="#services">See services <span>→</span></a></div>
+      <div class="facts"><span><b>20+</b>Years</span><span><b>70</b>Countries</span><span><b>UK</b>&amp; worldwide</span></div>
+    </div>
+    <div class="ph" data-enter><div style="height:100%"><img src="https://images.unsplash.com/photo-1573497620053-ea5300f94f21?w=900&q=80&auto=format&fit=crop" alt="Two professionals in a one-to-one coaching conversation" width="900" height="1125" data-source="stand-in"></div></div>
+  </div>
+</section>
+
+<section class="s light" id="profile">
+  <span class="q q1"></span><span class="q q2"></span>
+  <div class="wrap">
+    <p class="kick">Profile</p>
+    <h2>Your consultant, at a glance.</h2>
+    <article class="profile">
+      <div class="avatar" aria-hidden="true">LN</div>
+      <div>
+        <div class="name"><h3>Luke Norman</h3><span class="badge">Training &amp; OD</span><span class="badge g">Available 2027</span></div>
+        <ul class="meta">
+          <li>Global Training &amp; Organisational Development Manager at WTBS</li>
+          <li>Based in Odemira, Portugal. Works with UK and international teams</li>
+          <li>IBM Enterprise Design Thinking certificate</li>
+        </ul>
+        <p>I design learning strategies, operational standards and training for 1,500+ people across 70 countries. My background is in multilingual publishing, so I build training that survives translation and works for people on the ground.</p>
+      </div>
+      <div class="side">
+        <div class="nums"><div><b>20+</b><span>years</span></div><div><b>1,500+</b><span>people</span></div><div><b>1,000+</b><span>languages</span></div></div>
+        <a class="btn btn-dark" href="https://www.linkedin.com/in/luke-norman-a7023b115/" target="_blank" rel="noopener">Message Luke on LinkedIn <span>→</span></a>
+        <a class="btn btn-line-d" href="#services">See services <span>→</span></a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="s" id="services">
+  <div class="wrap">
+    <p class="kick">Services</p>
+    <h2>Six ways to work with Luke.</h2>
+    <div class="tiles">
+      <a class="tile" href="#difference"><div class="im"><img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=800&q=80&auto=format&fit=crop" alt="A training room with a group watching a projected slide" width="800" height="500" data-source="stand-in" loading="lazy"></div><h3>Training programmes</h3><p>Courses and materials built on adult learning principles.</p><span class="arrow">The approach <span>→</span></span></a>
+      <a class="tile" href="#difference"><div class="im"><img src="https://images.unsplash.com/photo-1573164574572-cb89e39749b4?w=800&q=80&auto=format&fit=crop" alt="A new team member being shown work at a shared table" width="800" height="500" data-source="stand-in" loading="lazy"></div><h3>Onboarding</h3><p>Localised starts for regional workforces.</p><span class="arrow">The approach <span>→</span></span></a>
+      <a class="tile" href="#difference"><div class="im"><img src="https://images.unsplash.com/photo-1542626991-cbc4e32524cc?w=800&q=80&auto=format&fit=crop" alt="Process steps written on sticky notes on a corkboard" width="800" height="500" data-source="stand-in" loading="lazy"></div><h3>SOPs and audits</h3><p>Clear procedures and quality checks for every site.</p><span class="arrow">The approach <span>→</span></span></a>
+      <a class="tile" href="#difference"><div class="im"><img src="https://images.unsplash.com/photo-1572021335469-31706a17aaef?w=800&q=80&auto=format&fit=crop" alt="Four colleagues smiling around a laptop" width="800" height="500" data-source="stand-in" loading="lazy"></div><h3>Cross-cultural teams</h3><p>Communication habits that bridge languages.</p><span class="arrow">The approach <span>→</span></span></a>
+      <a class="tile" href="#difference"><div class="im"><img src="https://images.unsplash.com/photo-1758876203324-8ec35719f7a7?w=800&q=80&auto=format&fit=crop" alt="Two colleagues sorting ideas on a sticky note wall" width="800" height="500" data-source="stand-in" loading="lazy"></div><h3>Workflow reviews</h3><p>Find the bottleneck, then fix it with the team.</p><span class="arrow">The approach <span>→</span></span></a>
+      <a class="tile" href="#difference"><div class="im"><img src="https://images.unsplash.com/photo-1551836022-4c4c79ecde51?w=800&q=80&auto=format&fit=crop" alt="Two managers in a meeting reviewing documents" width="800" height="500" data-source="stand-in" loading="lazy"></div><h3>Manager coaching</h3><p>Help leaders carry change through their teams.</p><span class="arrow">The approach <span>→</span></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="s light" id="difference">
+  <span class="q q3"></span>
+  <div class="wrap diff">
+    <div>
+      <p class="kick">Approach</p>
+      <h2>The difference in Luke’s approach.</h2>
+      <ul class="checks">
+        <li><div><b>Time on the ground</b><span>Over a decade working in Europe, Africa, the Middle East and Asia.</span></div></li>
+        <li><div><b>Built for translation</b><span>Training written to work in 1,000+ languages, including sign language and braille.</span></div></li>
+        <li><div><b>Owned by your managers</b><span>Trainers and leaders are coached to run it themselves.</span></div></li>
+        <li><div><b>Measured in the workflow</b><span>Success is fewer bottlenecks, not a course completion rate.</span></div></li>
+      </ul>
+    </div>
+    <div class="ph"><img src="https://images.unsplash.com/photo-1758691736493-aa6d22c0f8a6?w=1000&q=80&auto=format&fit=crop" alt="A man presenting a plan to colleagues in an office" width="1000" height="1000" data-source="stand-in" loading="lazy"></div>
+  </div>
+</section>
+
+<section class="s olive" id="journey">
+  <div class="wrap">
+    <p class="kick">Experience</p>
+    <h2>Five roles in 29 years.</h2>
+    <div class="steps">
+      <div class="step"><span class="y">1997</span><b>Prepress Specialist</b><span>DTP Associates, Bristol</span></div>
+      <div class="step"><span class="y">2003</span><b>Prepress &amp; Press Technician</b><span>IBSA, London</span></div>
+      <div class="step"><span class="y">2007</span><b>Production Specialist &amp; Project Lead</b><span>IBSA, London</span></div>
+      <div class="step"><span class="y">2012</span><b>Global Operations &amp; Training Consultant</b><span>WTBS, London</span></div>
+      <div class="step"><span class="y">2020</span><b>Global Training &amp; OD Manager</b><span>WTBS, remote from Portugal</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="s close" id="contact">
+  <div class="wrap grid">
+    <div>
+      <p class="kick">Availability</p>
+      <h2>Availability for UK and global teams.</h2>
+      <p>Consulting projects, programme design or a senior L&amp;D role.</p>
+      <a class="btn btn-mint" href="https://www.linkedin.com/in/luke-norman-a7023b115/" target="_blank" rel="noopener">Message Luke on LinkedIn <span>→</span></a>
+    </div>
+    <div class="where">
+      <div><span>United Kingdom</span><b>On site or hybrid</b></div>
+      <div><span>Europe</span><b>On site or remote</b></div>
+      <div><span>Worldwide</span><b>Remote</b></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>© 2026 Luke Norman</span><span>Photographs: Unsplash, stand-ins until Luke’s own are supplied</span></div></footer>
+</body>
+</html>
