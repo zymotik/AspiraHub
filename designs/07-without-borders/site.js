@@ -1,3 +1,12 @@
+// Contact email, shown on Let's Collaborate and in every footer. Change it here only.
+// info@aspirahub.xx is temporary until the domain is registered.
+const EMAIL = 'info@aspirahub.xx';
+document.querySelectorAll('[data-email]').forEach(a => {
+  a.href = `mailto:${EMAIL}`;
+  a.textContent = EMAIL;
+  a.closest('.mail').hidden = false;
+});
+
 // Menu button (small screens)
 const burger = document.querySelector('.burger'), nav = document.getElementById('nav');
 burger.addEventListener('click', () => {

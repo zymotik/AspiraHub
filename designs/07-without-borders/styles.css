@@ -132,6 +132,8 @@ header{background:var(--navy);color:var(--cream);position:sticky;top:0;z-index:2
 .step .y{display:block;font-weight:600;margin-bottom:6px;color:var(--gold-d)}
 .navy .step .y{color:var(--gold-l)}
 
+.hero .mail{margin-top:20px}
+
 /* languages */
 .langs{display:flex;flex-wrap:wrap;gap:4px 36px;margin:30px 0 8px}
 .langs a{font:400 clamp(2.2rem,4.6vw,3.8rem)/1.2 var(--serif);color:var(--cream);text-decoration:none;border-bottom:1px solid var(--line-d);transition:border-color .2s,color .2s}
@@ -194,6 +196,7 @@ td.t{font-weight:600;color:var(--teal);white-space:nowrap;width:18%}
 .routes b{color:var(--ink)}
 footer{background:var(--navy);color:var(--on-dark);border-top:1px solid var(--line-d);padding:48px 0 36px;font-size:.95rem}
 footer .top{display:flex;justify-content:space-between;gap:32px 64px;flex-wrap:wrap;margin-bottom:36px}
+.reach{display:grid;gap:14px;align-content:start}
 footer ul{display:grid;grid-template-columns:auto auto;gap:2px 40px}
 footer li a{display:inline-block;padding:8px 0;text-underline-offset:4px;text-decoration-color:var(--line-d)}
 footer li a:hover{text-decoration-color:currentColor}
